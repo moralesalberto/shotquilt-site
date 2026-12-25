@@ -22,126 +22,117 @@
     </div>
   </header>
 
-  <main>
-    <div class="hero">
-      <div class="wrap">
-        <img class="icon" src="images/icon.svg" alt="ShotQuilt app icon">
-        <h1>Screenshots, <span>stitched together</span>.</h1>
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Screenshots, <span>stitched together.</span></h1>
         <p class="lede">Bring screenshots and video frames together on one canvas. Annotate, rearrange, crop and sketch wireframes around them. Then save your work, copy it or export it.</p>
         <div class="badges">
-          <span class="badge">Coming soon to the Mac App Store</span>
-          <span class="badge">Coming soon to the Microsoft Store</span>
+          <span class="badge"><small>Coming soon to</small>the Mac App Store</span>
+          <span class="badge"><small>Coming soon to</small>the Microsoft Store</span>
         </div>
         <p class="meta">For macOS 14 Sonoma or later · Windows 10 or 11</p>
       </div>
-      <div class="wrap">
-        <img class="shot" src="images/canvas.png" width="1220" height="570"
-             alt="A ShotQuilt canvas: an order receipt with the customer details grayed out and the card number blurred, lettered steps a and b, a sticky note explaining them, and a phone sign-in screen sketched as a wireframe.">
-      </div>
-    </div>
-
-    <section id="how">
-      <div class="wrap">
-        <h2>From screenshots to canvas in one shortcut</h2>
-        <p class="sub">ShotQuilt works with the screenshots you already take. No new capture tool to learn, no complicated setup, and no permissions to grant. Just open your canvas and start creating.</p>
-        <ol class="steps">
-          <li><strong>Open your canvas</strong>Bring up a canvas from anywhere with a single keyboard shortcut.</li>
-          <li><strong>Add your screenshots</strong>Insert one or several screenshots, revisit recent images, capture frames from a screen recording, or start with a blank canvas and build a wireframe.</li>
-          <li><strong>Make it yours</strong>Add arrows, shapes, text, sticky notes and numbered steps. Blur or redact sensitive information. Move buttons and other objects wherever you want.</li>
-          <li><strong>Save or share</strong>Save your canvas to keep editing later, copy it to the clipboard, or export it as a PNG.</li>
-        </ol>
-      </div>
+      <img class="window" src="images/hero.png" width="1099" height="550"
+           alt="A ShotQuilt window: a dashboard screenshot with its Conversion tile circled, a speech bubble, two sticky notes, an arrow and a phone sign-in wireframe.">
     </section>
 
-    <section id="move" class="alt">
-      <div class="wrap">
-        <p class="eyebrow">Smart Select</p>
+    <section class="panel how" id="how">
+      <div class="panel-text">
+        <h2>From screenshots to canvas in one shortcut.</h2>
+        <p class="small">ShotQuilt works with the screenshots you already take. No new capture tool to learn, no complicated setup.</p>
+      </div>
+      <ol class="steps">
+        <li><span class="num blue">1</span><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M6 10h.01M9.5 10h.01M13 10h.01M16.5 10h.01M7 14h10"/></svg><strong>Open your canvas</strong><span>Bring up a canvas from anywhere with a keyboard shortcut.</span></li>
+        <li><span class="num green">2</span><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 16l-5-5-9 9"/></svg><strong>Add your screenshots</strong><span>Insert images, capture frames or start with a blank canvas.</span></li>
+        <li><span class="num orange">3</span><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20z"/><path d="M14 7l3 3"/></svg><strong>Make it yours</strong><span>Add annotations, move objects and more.</span></li>
+        <li><span class="num purple">4</span><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 7.5L12 3l4.5 4.5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg><strong>Save or share</strong><span>Keep your work, copy it or export it as a PNG.</span></li>
+      </ol>
+    </section>
+
+    <section class="panel tint-blue feature" id="move">
+      <div class="panel-text">
+        <span class="pill blue">Smart Select</span>
         <h2>Move anything. The background takes care of itself.</h2>
-        <div class="text">
-          <p>What if you could move individual elements inside a screenshot without having to edit the original image? That's exactly what Smart Select does.</p>
-          <p>Select individual buttons, icons, text or other objects within a screenshot and move them wherever you want. ShotQuilt automatically fills in the space they leave behind, making it look as though the element was never there.</p>
-          <p>Drag an element somewhere else, rearrange a layout, or remove something entirely. No Photoshop skills or manual background cleanup required.</p>
-          <p>Prefer more control? Rectangle Select lets you grab precisely the area you choose.</p>
-          <p>And on Mac, Smart Select works with photos too. Lift people or objects out of a photo and ShotQuilt fills in the background using the surrounding texture.</p>
-        </div>
-        <img class="shot" src="images/move.png" width="1220" height="500" loading="lazy"
-             alt="Two screenshots of a Reports page. In the first, a dashed Smart Select outline surrounds the Export and Share buttons at the top right. In the second, the buttons sit below the table, a teal arrow shows where they went, and the top right is filled in with the page's background.">
+        <p class="small">Select individual buttons, icons or text inside a screenshot and move them wherever you want. ShotQuilt automatically fills in the space they leave behind. On the Mac it works on photos too.</p>
+      </div>
+      <div class="flow">
+        <figure class="card-shot"><div class="chrome"><i></i><i></i><i></i></div><img src="images/select-1.png" width="210" height="100" alt="A Reports page with Export and Share buttons at the top right."><figcaption>Original</figcaption></figure>
+        <span class="arrow" aria-hidden="true">→</span>
+        <figure class="card-shot"><div class="chrome"><i></i><i></i><i></i></div><img src="images/select-2.png" width="210" height="100" alt="The same page with a dashed Smart Select outline around the Export and Share buttons."><figcaption>Pick it…</figcaption></figure>
+        <span class="arrow" aria-hidden="true">→</span>
+        <figure class="card-shot"><div class="chrome"><i></i><i></i><i></i></div><img src="images/select-3.png" width="210" height="100" alt="The page after the move: the buttons sit next to Filter, and the top right is filled in with the page's background."><figcaption>…and the gap fills in.</figcaption></figure>
       </div>
     </section>
 
-    <section id="video">
-      <div class="wrap">
-        <p class="eyebrow">Video frame extraction</p>
+    <section class="panel tint-purple feature" id="video">
+      <div class="panel-text">
+        <span class="pill purple">Video Frame Extraction</span>
         <h2>Get the exact moment you need.</h2>
-        <div class="text">
-          <p><strong>Turn your screen recordings into a collection of editable screenshots.</strong></p>
-          <p>Have a screen recording showing a bug, a workflow or something you want to explain? There's no need to repeatedly pause, rewind and take screenshots manually.</p>
-          <p>Insert a video into ShotQuilt and open the frame picker. Scrub through the recording or step forward and backward one frame at a time until you find exactly the moment you're looking for.</p>
-          <p>Click <em>Capture</em> and the frame appears directly on your canvas, ready to annotate, crop, rearrange or combine with other screenshots.</p>
-          <p>Capture as many frames as you need. Only the captured frames are kept, never the original video.</p>
+        <p class="small">Turn your screen recordings into a collection of editable screenshots. Scrub through the video, find the frame you want, and capture it with a single click.</p>
+      </div>
+      <div class="flow video-flow">
+        <div class="picker">
+          <img class="shadowed" src="images/picker.png" width="588" height="436" loading="lazy" alt="ShotQuilt's frame picker showing a screen recording at frame 117 of 150, with frame step buttons, Done and Capture.">
+          <div class="strip" aria-hidden="true">
+            <img src="images/strip-1.png" alt="">
+            <img src="images/strip-2.png" alt="">
+            <img src="images/strip-3.png" alt="">
+            <img src="images/strip-4.png" alt="" class="on">
+            <img src="images/strip-5.png" alt="">
+          </div>
         </div>
-        <img class="shot" src="images/video.png" width="1220" height="570" loading="lazy"
-             alt="A screen recording open in ShotQuilt's frame picker at frame 93 of 450, with back and forward frame buttons and a Capture button; an arrow shows the captured frame on the canvas, circled and numbered.">
+        <span class="arrow" aria-hidden="true">→</span>
+        <figure class="captured"><img class="shadowed" src="images/captured.png" width="517" height="299" loading="lazy" alt="The captured frame on the canvas, with its tooltip circled in red and a numbered step."><figcaption><span class="pill purple">Captured frame</span></figcaption></figure>
       </div>
     </section>
 
-    <section id="who" class="alt">
-      <div class="wrap">
+    <section class="split" id="who">
+      <div class="panel-text">
         <h2>Who is ShotQuilt for?</h2>
-        <p class="sub"><strong>For the things you need to show, explain or figure out.</strong> Whether you're reporting a bug, documenting a process, sketching an interface or simply organizing visual ideas, ShotQuilt gives you one place to bring everything together.</p>
-        <div class="grid two">
-          <div class="card"><h3><span class="dot coral"></span>Developers and QA testers</h3><p>Document bugs, highlight interface problems and create clear, visual walkthroughs. Combine screenshots from different states of an application to show exactly what's happening and what needs attention.</p></div>
-          <div class="card"><h3><span class="dot teal"></span>Designers and product managers</h3><p>Explore interface ideas, rearrange UI elements and sketch wireframes directly on top of screenshots. Communicate design concepts and proposed changes without opening a full design application.</p></div>
-          <div class="card"><h3><span class="dot navy"></span>Technical writers and educators</h3><p>Create step-by-step instructions, tutorials and documentation using annotated screenshots and captured video frames. Make complex processes easier to understand.</p></div>
-          <div class="card"><h3><span class="dot mustard"></span>Anyone who works visually</h3><p>Sometimes a picture is worth a thousand words, but a collection of pictures with arrows, notes and annotations can be even better. Bring your visual ideas together, organize them and share them in a way that makes sense.</p></div>
-        </div>
+        <p class="lead2">For the things you need to show, explain or figure out.</p>
+        <p class="small">Whether you're reporting a bug, documenting a process, sketching an interface or simply organizing visual ideas, ShotQuilt gives you one place to bring everything together.</p>
+      </div>
+      <div class="who">
+        <div class="who-card coral"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg><h3>Developers and QA testers</h3><p>Document bugs and create clear walkthroughs.</p></div>
+        <div class="who-card teal"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.6-.8 1.6-1.6 0-1.3-1.2-1.6-1.2-2.7 0-.9.7-1.5 1.6-1.5H16a5 5 0 0 0 5-5c0-3.9-4-7.2-9-7.2z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/></svg><h3>Designers and product managers</h3><p>Explore ideas and communicate design concepts.</p></div>
+        <div class="who-card mustard"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11v5c2.5 2 9.5 2 12 0v-5M22 9v6"/></svg><h3>Technical writers and educators</h3><p>Create tutorials and step-by-step guides.</p></div>
+        <div class="who-card navy"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.3-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.9.7 3.1 2.4 3.5 5.2"/></svg><h3>Anyone who works visually</h3><p>Bring your visual ideas together and share them.</p></div>
       </div>
     </section>
 
-    <section id="features">
-      <div class="wrap">
-        <h2>Everything you need, all on one canvas</h2>
-        <p class="sub">ShotQuilt isn't limited to one screenshot at a time. Bring screenshots, notes, annotations and wireframes together on a flexible workspace. Arrange everything side by side and create a complete visual explanation, walkthrough or design.</p>
-        <div class="grid">
-          <div class="card"><h3><span class="dot coral"></span>Annotate</h3><p>Draw with a pen, highlight with a neon marker, or add arrows, lines, boxes, ovals, text, speech bubbles and sticky notes. Customize individual words with their own colors, fonts and sizes. Your chosen colors stay ready for the next time you use them, and arrows stay attached to the elements they point to.</p></div>
-          <div class="card"><h3><span class="dot teal"></span>Numbered steps</h3><p>Make instructions easier to follow. Click to add numbered or lettered markers (1, 2, 3 or a, b, c) to screenshots and other elements. Great for walkthroughs, tutorials and bug reports.</p></div>
-          <div class="card"><h3><span class="dot navy"></span>Blur and redact</h3><p>Hide sensitive information before sharing. Blur anything beneath a box, gray out text in an area, or cover details completely with black redaction. Redactions move, resize and crop along with the screenshots they cover.</p></div>
-          <div class="card"><h3><span class="dot mustard"></span>Wireframes</h3><p>Sketch interface ideas without starting from scratch. Add buttons, inputs with labels, checkboxes, radio buttons, toggles and dropdowns. Use dialog, window, iPhone and Android frames that move and resize along with their contents.</p></div>
-          <div class="card"><h3><span class="dot coral"></span>Crop without losing anything</h3><p>Crop freely without permanently removing anything. ShotQuilt keeps the original image pixels, so you can always widen the view or restore the full image.</p></div>
-          <div class="card"><h3><span class="dot teal"></span>Arrange</h3><p>Put everything exactly where it belongs. Select multiple elements, align and distribute them, group related objects, duplicate them and use alignment guides to keep everything in place.</p></div>
-          <div class="card"><h3><span class="dot navy"></span>Sheets and saved canvases</h3><p>Keep related work together with multiple sheets in a single canvas. Switch between sheets using tabs, save your canvas as a document, and reopen it whenever you're ready to continue. Saved canvases also have thumbnails in Finder.</p></div>
-          <div class="card"><h3><span class="dot mustard"></span>Frames from video</h3><p>Insert a screen recording, move through it frame by frame and capture the exact moments you need. Each captured frame becomes a screenshot you can edit and arrange on your canvas.</p></div>
-          <div class="card"><h3><span class="dot coral"></span>Export</h3><p>Copy your work to the clipboard and paste it back into ShotQuilt as editable objects, or paste it as a picture into other apps. Prefer a file? Export a PNG at 1×, 2× or 3× resolution, either of the entire sheet or just the selected elements.</p></div>
-        </div>
+    <section class="split" id="features">
+      <div class="panel-text">
+        <h2>Everything you need, all on one canvas.</h2>
+        <p class="small">ShotQuilt isn't limited to one screenshot at a time. Bring screenshots, notes, annotations and wireframes together on a flexible workspace.</p>
       </div>
+      <ul class="feats">
+        <li><svg class="ic teal" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20z"/></svg>Annotate</li>
+        <li><svg class="ic navy" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11"/></svg>Wireframes</li>
+        <li><svg class="ic purple" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>Sheets and saved canvases</li>
+        <li><svg class="ic green" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10.5 9l2-1.5V16"/></svg>Numbered steps</li>
+        <li><svg class="ic blue" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2v14a2 2 0 0 0 2 2h14"/><path d="M2 6h14a2 2 0 0 1 2 2v14"/></svg>Crop without losing anything</li>
+        <li><svg class="ic blue" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4.5-2.5L10 9.5z"/></svg>Frames from video</li>
+        <li><svg class="ic orange" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/><path d="M9 12h6M9 15h6M10 9h4"/></svg>Blur and redact</li>
+        <li><svg class="ic navy" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3v18"/><rect x="7" y="5" width="12" height="5" rx="1"/><rect x="7" y="14" width="8" height="5" rx="1"/></svg>Arrange</li>
+        <li><svg class="ic blue" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 10.5L12 15l4.5-4.5"/><path d="M4 19h16"/></svg>Export</li>
+      </ul>
     </section>
 
-    <section id="support" class="alt">
-      <div class="wrap">
-        <h2>Support</h2>
-        <p class="sub">Questions, bugs or ideas? Email <a href="mailto:support@shotquilt.com">support@shotquilt.com</a>. A real person reads every message.</p>
-
-        <details>
-          <summary>How do I get my screenshots onto a canvas?</summary>
-          <p>Take screenshots the way you normally do. Then click <em>Insert</em> in the canvas toolbar and choose one or several images. You can also drag images directly onto the canvas, paste them from the clipboard, or click <em>Recents</em> to insert an image you've used before.</p>
-        </details>
-        <details>
-          <summary>Can I use a screen recording?</summary>
-          <p>Absolutely. Insert a screen recording just like a screenshot, or drag one onto your canvas. ShotQuilt opens a frame picker where you can scrub through the video or step forward and backward one frame at a time. When you find the moment you want, click <em>Capture</em> to add it to your canvas.</p>
-          <p>Capture as many frames as you need. Only the captured frames are kept, never the original video.</p>
-        </details>
-        <details>
-          <summary>Does ShotQuilt need any permissions?</summary>
-          <p>No screen-recording permissions are required. ShotQuilt only reads the files you choose to open, and it never records your screen.</p>
-        </details>
-        <details>
-          <summary>How do I contact support from the app?</summary>
-          <p>Choose Help ▸ Contact Support…, write your message, attach any files that might help, and click Send. ShotQuilt prepares an email in your mail app for you to review and send.</p>
-        </details>
-        <details>
-          <summary>Can I change the shortcut that opens the canvas?</summary>
-          <p>Yes. Open ShotQuilt's Settings, click the current shortcut and press the keys you'd like to use.</p>
-        </details>
+    <section class="panel support" id="support">
+      <div class="contact">
+        <h2><svg class="ic blue" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></svg>Support</h2>
+        <p class="small">Questions, bugs or ideas? Email <a href="mailto:support@shotquilt.com">support@shotquilt.com</a>. A real person reads every message.</p>
+      </div>
+      <div class="faq">
+        <h3>Frequently asked questions</h3>
+        <div class="faq-grid">
+          <details><summary>How do I add screenshots?</summary><p>Take screenshots the way you normally do, then click <em>Insert</em> in the canvas toolbar and choose one or several. You can also drag images onto the canvas, paste them, or click <em>Recents</em> to insert one you've used before.</p></details>
+          <details><summary>Can I capture a video frame?</summary><p>Yes. Insert a screen recording like a screenshot, or drag it onto the canvas. Step through it frame by frame and click <em>Capture</em> to add the frame you want. Only the captured frames are kept, never the video.</p></details>
+          <details><summary>Does ShotQuilt need permissions?</summary><p>No. ShotQuilt only reads the files you choose to open, and it never records your screen.</p></details>
+          <details><summary>How do I contact support?</summary><p>Choose Help ▸ Contact Support…, write your message, attach any files that help, and click Send. ShotQuilt prepares an email in your mail app for you to review and send.</p></details>
+          <details><summary>Can I change the shortcut?</summary><p>Yes. Open ShotQuilt's Settings, click the current shortcut and press the keys you'd like to use.</p></details>
+        </div>
       </div>
     </section>
   </main>
