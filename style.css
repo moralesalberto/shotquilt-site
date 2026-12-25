@@ -44,6 +44,7 @@ img { max-width: 100%; height: auto; display: block; }
   background: var(--ink); color: #fff; border-radius: 12px;
   padding: 12px 20px; font-weight: 600; font-size: 16px; text-decoration: none;
 }
+.badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 .badge small { display: block; font-weight: 400; font-size: 12px; opacity: 0.8; line-height: 1.2; }
 .badge:hover { color: #fff; background: #000; }
 .meta { margin-top: 14px; font-size: 14px; color: var(--muted); }
