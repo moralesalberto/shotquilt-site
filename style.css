@@ -62,8 +62,14 @@ section { padding: 72px 0; }
 section.alt { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 h2 { font-size: clamp(26px, 3.4vw, 36px); letter-spacing: -0.01em; line-height: 1.15; margin: 0 0 12px; }
 .sub { color: var(--muted); margin: 0 0 36px; max-width: 640px; }
+.sub strong, .text strong { color: var(--ink); }
+.eyebrow { color: var(--teal); font-weight: 700; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 8px; }
+.text { color: var(--muted); max-width: 680px; margin: 0 0 36px; }
+.text p { margin: 0 0 14px; }
+.text p:last-child { margin-bottom: 0; }
 
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+.grid.two { grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); }
 .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
 .card h3 { margin: 0 0 6px; font-size: 18px; display: flex; align-items: center; gap: 10px; }
 .card p { margin: 0; color: var(--muted); font-size: 16px; }
@@ -72,7 +78,7 @@ h2 { font-size: clamp(26px, 3.4vw, 36px); letter-spacing: -0.01em; line-height: 
 .mustard { background: var(--mustard); } .navy { background: var(--navy); }
 
 /* Steps */
-.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; counter-reset: step; margin: 0; padding: 0; }
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: 18px; counter-reset: step; margin: 0; padding: 0; }
 .steps li { list-style: none; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 22px 22px 66px; position: relative; color: var(--muted); }
 .steps li strong { color: var(--ink); display: block; margin-bottom: 2px; }
 .steps li::before {
