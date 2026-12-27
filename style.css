@@ -58,14 +58,10 @@ h2 { font-size: clamp(26px, 3vw, 34px); letter-spacing: -0.015em; line-height: 1
 .loop img:nth-child(2) { animation-delay: 3s; }
 .loop img:nth-child(3) { animation-delay: 6s; }
 .loop img:nth-child(4) { animation-delay: 9s; }
-.hero-loop figcaption { position: relative; height: 1.4em; margin-top: 18px; text-align: center; font-weight: 800; font-size: clamp(24px, 2.6vw, 32px); letter-spacing: -0.01em; }
-.hero-loop figcaption span { position: absolute; inset: 0; opacity: 0; animation: hero-caption 12s infinite; }
-.hero-loop figcaption span:nth-child(2) { animation-delay: 6s; }
 @keyframes hero-frame { 0% { opacity: 0; } 4% { opacity: 1; } 25% { opacity: 1; } 29% { opacity: 0; } 100% { opacity: 0; } }
-@keyframes hero-caption { 0% { opacity: 0; } 3% { opacity: 1; } 48% { opacity: 1; } 51% { opacity: 0; } 100% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
-  .loop img, .hero-loop figcaption span { animation: none; }
-  .loop img:nth-child(2), .hero-loop figcaption span:nth-child(1) { opacity: 1; }
+  .loop img { animation: none; }
+  .loop img:nth-child(2) { opacity: 1; }
 }
 .window { border-radius: 12px; border: 1px solid #ddd6ca; box-shadow: 0 30px 70px -28px rgba(35, 38, 43, 0.45); background: #fff; }
 
