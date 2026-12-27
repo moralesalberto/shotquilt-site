@@ -41,7 +41,7 @@ h2 { font-size: clamp(26px, 3vw, 34px); letter-spacing: -0.015em; line-height: 1
 /* Icons */
 .ic { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 .ic.teal { color: var(--teal); } .ic.navy { color: var(--navy); } .ic.purple { color: var(--purple); }
-.ic.green { color: var(--green); } .ic.blue { color: var(--blue); } .ic.orange { color: var(--orange); }
+.ic.coral { color: var(--coral); } .ic.green { color: var(--green); } .ic.blue { color: var(--blue); } .ic.orange { color: var(--orange); }
 
 /* Hero */
 .hero { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 48px; align-items: center; padding: 28px 0 44px; }
